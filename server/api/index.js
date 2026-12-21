@@ -1,3 +1,4 @@
+
 import { app } from "../server/src/app.js";
 import { config, assertConfig } from "../server/src/config/env.js";
 import { connectDatabase } from "../server/src/config/db.js";
