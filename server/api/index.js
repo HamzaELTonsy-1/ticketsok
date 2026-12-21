@@ -8,7 +8,7 @@ export default async function handler(req, res) {
   try {
     assertConfig();
 
-    if (!databaseReady) {
+    if (!databaseReady) { 
       databaseReady = connectDatabase(config.mongoUri).catch((error) => {
         databaseReady = undefined;
         throw error;
