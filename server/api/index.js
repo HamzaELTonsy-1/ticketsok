@@ -1,6 +1,6 @@
-import { app } from "../src/app.js";
-import { config, assertConfig } from "../src/config/env.js";
-import { connectDatabase } from "../src/config/db.js";
+import { app } from "../server/src/app.js";
+import { config, assertConfig } from "../server/src/config/env.js";
+import { connectDatabase } from "../server/src/config/db.js";
 
 let databaseReady;
 
@@ -21,7 +21,7 @@ export default async function handler(req, res) {
     console.error("API startup error:", error.message);
 
     return res.status(500).json({
-      message: "Server temporarily unavailable",
+      message: "Server temporarily unavailable"
     });
   }
 }
